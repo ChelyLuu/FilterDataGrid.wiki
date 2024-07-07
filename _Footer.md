@@ -11,16 +11,27 @@
 4、App.xml引用资源
 
  <Application.Resources>
+
      <ResourceDictionary>
+
          <ResourceDictionary.MergedDictionaries>
+
              <materialDesign:BundledTheme
+
                  BaseTheme="Light"
+
                  PrimaryColor="Red"
+
                  SecondaryColor="Lime" />
+
              <ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Defaults.xaml" />
+
              <ResourceDictionary Source="pack://application:,,,/FilterDataGrid;component/Themes/Generic.xaml" />
+
          </ResourceDictionary.MergedDictionaries>
+
      </ResourceDictionary>
+
  </Application.Resources>
 
 5、窗口使用
