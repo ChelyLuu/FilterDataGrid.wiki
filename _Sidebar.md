@@ -3,3 +3,5 @@
 [功能介绍](https://github.com/ChelyLuu/FilterDataGrid/wiki/%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
 
 > [行号显示](https://github.com/ChelyLuu/FilterDataGrid/wiki/%E8%A1%8C%E5%8F%B7%E6%98%BE%E7%A4%BA)
+
+> [列头过滤](https://github.com/ChelyLuu/FilterDataGrid/wiki/%E5%88%97%E5%A4%B4%E8%BF%87%E6%BB%A4)
