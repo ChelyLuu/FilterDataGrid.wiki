@@ -1,4 +1,3 @@
-欢迎使用FilterDataGrid自定义控件，本控件源码完全开源，仅供参考、学习使用。本控件是基于Material Design In XAML第三方材质库创建的DataGrid。同时参考了其他大神的源码，在此表示感谢！
 
 使用方法：
 
